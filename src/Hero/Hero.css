@@ -29,6 +29,20 @@
   border: 1px solid #fff;
   border-radius: 50px;
   margin-top: 30px;
+  transition:
+    color 0.3s,
+    background-color 0.3s,
+    border-color 0.3s;
+}
+.hero__button:hover {
+  cursor: pointer;
+  border-color: transparent;
+  background-color: #fff;
+  color: #101828;
+}
+.hero__button:hover img {
+  filter: brightness(0) saturate(100%) invert(9%) sepia(9%) saturate(3288%)
+    hue-rotate(181deg) brightness(94%) contrast(97%);
 }
 .hero__icon {
   width: 27px;
