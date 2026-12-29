@@ -1,6 +1,7 @@
 import "./Shop.css";
 import { buttons, cards } from "./Elements";
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import ProductCard from "../ProductCard/ProductCard";
 
 export default function Shop() {
   const isMobile = window.matchMedia("(max-width:920px)").matches;
@@ -37,9 +38,7 @@ export default function Shop() {
       </div>
       <div className="shop__cards">
         {filteredCards.slice(0, numCards).map((card) => (
-          <div key={card.name} className="shop__card">
-            <img className="shop__image" src={card.img} alt="" />
-          </div>
+          <ProductCard key={card.name} title={card.name} img={card.img} />
         ))}
       </div>
       {filteredCards.length > numCards && (

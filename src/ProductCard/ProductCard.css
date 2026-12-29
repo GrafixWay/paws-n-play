@@ -1,0 +1,90 @@
+.card {
+  position: relative;
+  border-radius: 10px;
+  container-type: inline-size;
+}
+.card__image {
+  border-radius: 10px;
+  width: 100%;
+  height: 100%;
+}
+.card:hover .card--hover {
+  opacity: 1;
+  visibility: visible;
+}
+.card--hover {
+  transition: all 0.3s;
+  opacity: 0;
+  visibility: hidden;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  position: absolute;
+  border-radius: 10px;
+  inset: 0;
+  background-color: #1018288a;
+  padding-block: clamp(17px, 8.5cqi, 37px);
+  padding-inline: clamp(12px, 5.7cqi, 26px);
+  color: #fff;
+}
+.card__top {
+  display: flex;
+  justify-content: space-between;
+}
+.card__price {
+  font-size: clamp(13px, 6.7cqi, 29px);
+  font-weight: 500;
+  margin: 0;
+}
+.card__heart {
+  border: none;
+  background-color: transparent;
+}
+.card__icon {
+  width: clamp(13px, 6.7cqi, 29px);
+}
+.card__main {
+  text-align: center;
+}
+.card__title {
+  margin: 0;
+  font-size: clamp(18px, 9.1cqi, 39px);
+  font-weight: 700;
+}
+.card__text {
+  margin: 0;
+  font-size: clamp(10px, 4.8cqi, 21px);
+}
+.card__buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+.card__buttons div {
+  display: flex;
+  align-items: center;
+}
+.card__buttons div button {
+  border: none;
+  background-color: transparent;
+  color: #fff;
+  font-size: clamp(11px, 5.3cqi, 23px);
+  font-weight: 600;
+  font-family: inherit;
+  padding-inline: clamp(9px, 2.9cqi, 21px);
+  cursor: pointer;
+}
+.card__quantity {
+  margin: 0;
+}
+.card__button {
+  border-radius: 8px;
+  border: none;
+  color: #fff;
+  background-color: #101828;
+  background: linear-gradient(90deg, #101828 0%, #233250 100%);
+  font-size: clamp(11px, 5.3cqi, 23px);
+  padding-block: clamp(8px, 4cqi, 17px);
+  padding-inline: clamp(13px, 6.7cqi, 29px);
+  font-family: inherit;
+}
