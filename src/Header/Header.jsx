@@ -1,8 +1,15 @@
 import "./Header.css";
 import paws from "../assets/paws.svg";
+import menu from "./menu.svg";
 import { useState } from "react";
 
-const navItems = ["Shop", "Services", "About Us", "Blog", "Contact"];
+const navItems = [
+  { name: "Shop", menu: true },
+  { name: "Services", menu: true },
+  { name: "About Us", menu: false },
+  { name: "Blog", menu: false },
+  { name: "Contact", menu: false },
+];
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   return (
@@ -15,11 +22,12 @@ export default function Header() {
         {navItems.map((navItem) => (
           <a
             onClick={() => setIsOpen(false)}
-            key={navItem}
+            key={navItem.name}
             className="header__link"
-            href={`#${navItem.toLocaleLowerCase().replaceAll(" ", "-")}`}
+            href={`#${navItem.name.toLowerCase().replaceAll(" ", "-")}`}
           >
-            {navItem}
+            {navItem.name}
+            {navItem.menu && <img src={menu} alt="" />}
           </a>
         ))}
         <button onClick={() => setIsOpen(false)} className="header__button">
