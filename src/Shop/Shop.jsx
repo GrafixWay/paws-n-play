@@ -38,7 +38,13 @@ export default function Shop() {
       </div>
       <div className="shop__cards">
         {filteredCards.slice(0, numCards).map((card) => (
-          <ProductCard key={card.name} title={card.name} img={card.img} />
+          <ProductCard
+            key={card.name}
+            title={card.name}
+            img={card.img}
+            text="Lorem ipsum dolor sit amet consectetur. Vitae donec pellentesque ut eget tempor egestas diam."
+            isProduct
+          />
         ))}
       </div>
       {filteredCards.length > numCards && (

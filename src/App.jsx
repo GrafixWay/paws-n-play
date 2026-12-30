@@ -2,6 +2,7 @@ import "./App.css";
 import Header from "./Header/Header";
 import Hero from "./Hero/Hero";
 import Section from "./Section/Section";
+import Services from "./Services/Services";
 import Shop from "./Shop/Shop";
 import search from "./Shop/assets/search.svg";
 
@@ -22,10 +23,8 @@ export default function App() {
       >
         <Shop />
       </Section>
-      <Section title="Services">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur
-        voluptate deserunt ea, nam, praesentium non, cumque beatae nisi amet id
-        ad? Earum voluptatem ab saepe a ut magni ullam possimus.
+      <Section title="Services" container>
+        <Services />
       </Section>
     </div>
   );
